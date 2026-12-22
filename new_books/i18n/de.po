@@ -1,0 +1,130 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: New books\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "All series"
+msgstr "Alle Serien"
+
+msgid "An Apprise API server's notify address, e.g. http://apprise:8000/notify/manga: it passes the message on to the services set up there"
+msgstr "Die Notify-Adresse eines Apprise-API-Servers, z. B. http://apprise:8000/notify/manga: Er gibt die Nachricht an die dort eingerichteten Dienste weiter"
+
+msgid "Apprise API address"
+msgstr "Apprise-API-Adresse"
+
+msgid "Discord webhook"
+msgstr "Discord-Webhook"
+
+msgid "e.g. https://ntfy.sh/my-manga (your server and topic). Empty: no ntfy message"
+msgstr "z. B. https://ntfy.sh/my-manga (Ihr Server und Thema). Leer: keine ntfy-Nachricht"
+
+msgid "Every series"
+msgstr "Alle Serien"
+
+msgid "Fill in an ntfy, Discord or Apprise address first"
+msgstr "Tragen Sie zuerst eine ntfy-, Discord- oder Apprise-Adresse ein"
+
+msgid "Home: New for you, the books that turned up for the series you follow"
+msgstr "Start: Neu für Sie, die Bücher, die für die Serien dazukamen, denen Sie folgen"
+
+msgid "Keeps the last 90 days of new books in MangaVibe's database"
+msgstr "Speichert die neuen Bücher der letzten 90 Tage in der Datenbank von MangaVibe"
+
+msgid "Loading…"
+msgstr "Wird geladen…"
+
+msgid "MangaVibe: a new book"
+msgstr "MangaVibe: ein neues Buch"
+
+msgid "MangaVibe: a test message"
+msgstr "MangaVibe: eine Testnachricht"
+
+msgid "MangaVibe: {n} new books"
+msgstr "MangaVibe: {n} neue Bücher"
+
+msgid "Messages about"
+msgstr "Nachrichten über"
+
+msgid "New books"
+msgstr "Neue Bücher"
+
+msgid "New books will be told here."
+msgstr "Neue Bücher werden hier gemeldet."
+
+msgid "New books: a feed by day, and messages to ntfy, Discord or Apprise if you like"
+msgstr "Neue Bücher: ein Feed nach Tagen und, wenn Sie möchten, Nachrichten an ntfy, Discord oder Apprise"
+
+msgid "New books: {n} you haven't seen"
+msgstr "Neue Bücher: {n}, die Sie noch nicht gesehen haben"
+
+msgid "New for you"
+msgstr "Neu für Sie"
+
+msgid "New series"
+msgstr "Neue Serien"
+
+msgid "New series: {title}"
+msgstr "Neue Serie: {title}"
+
+msgid "Not sent to: {targets}"
+msgstr "Nicht gesendet an: {targets}"
+
+msgid "Nothing new in the series you follow (reading, planned, on hold or favorites)."
+msgstr "Nichts Neues in den Serien, denen Sie folgen (lesend, geplant, pausiert oder Favoriten)."
+
+msgid "Nothing new yet."
+msgstr "Noch nichts Neues."
+
+msgid "ntfy topic address"
+msgstr "ntfy-Themenadresse"
+
+msgid "Read"
+msgstr "Gelesen"
+
+msgid "Send a test message"
+msgstr "Testnachricht senden"
+
+msgid "Sends a message to the ntfy, Discord or Apprise addresses you give, and nowhere else"
+msgstr "Sendet eine Nachricht an die ntfy-, Discord- oder Apprise-Adressen, die Sie angeben, und nirgendwo sonst hin"
+
+msgid "Sent"
+msgstr "Gesendet"
+
+msgid "Series I follow"
+msgstr "Serien, denen ich folge"
+
+msgid "Series someone reads"
+msgstr "Serien, die jemand liest"
+
+msgid "Show"
+msgstr "Zeigen"
+
+msgid "The webhook address from a Discord channel's settings → Integrations"
+msgstr "Die Webhook-Adresse aus den Einstellungen eines Discord-Kanals → Integrationen"
+
+msgid "Today"
+msgstr "Heute"
+
+msgid "What turned up in the library over the last 90 days, newest first. Not the books a new library brought when it was added."
+msgstr "Was in den letzten 90 Tagen in der Bibliothek dazugekommen ist, das Neueste zuerst. Ohne die Bücher, die eine neue Bibliothek beim Hinzufügen mitgebracht hat."
+
+msgid "What turned up in your library: a feed by day for the series you follow (with a Home row), and a message per scan to ntfy, Discord or Apprise if you like."
+msgstr "Was in Ihrer Bibliothek dazugekommen ist: eine Liste nach Tagen für die Serien, denen Sie folgen (mit einer Zeile auf der Startseite), und auf Wunsch eine Nachricht pro Scan an ntfy, Discord oder Apprise."
+
+msgid "Yesterday"
+msgstr "Gestern"
+
+msgid "You're behind"
+msgstr "Sie sind im Rückstand"
+
+msgid "{n} chapter out that you don't have"
+msgid_plural "{n} chapters out that you don't have"
+msgstr[0] "{n} Kapitel erschienen, das Sie nicht haben"
+msgstr[1] "{n} Kapitel erschienen, die Sie nicht haben"
+
+msgid "{out} out, you have up to {have}"
+msgstr "{out} erschienen, Sie haben bis {have}"

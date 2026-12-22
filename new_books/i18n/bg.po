@@ -1,0 +1,130 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: New books\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "All series"
+msgstr "Всички поредици"
+
+msgid "An Apprise API server's notify address, e.g. http://apprise:8000/notify/manga: it passes the message on to the services set up there"
+msgstr "Адресът за известия на сървър Apprise API, напр. http://apprise:8000/notify/manga: той препраща съобщението към услугите, настроени там"
+
+msgid "Apprise API address"
+msgstr "Адрес на Apprise API"
+
+msgid "Discord webhook"
+msgstr "Discord webhook"
+
+msgid "e.g. https://ntfy.sh/my-manga (your server and topic). Empty: no ntfy message"
+msgstr "напр. https://ntfy.sh/my-manga (вашият сървър и тема). Празно: без съобщение в ntfy"
+
+msgid "Every series"
+msgstr "Всички поредици"
+
+msgid "Fill in an ntfy, Discord or Apprise address first"
+msgstr "Първо попълнете адрес за ntfy, Discord или Apprise"
+
+msgid "Home: New for you, the books that turned up for the series you follow"
+msgstr "Начало: Ново за вас, книгите, появили се за сериите, които следите"
+
+msgid "Keeps the last 90 days of new books in MangaVibe's database"
+msgstr "Пази новите книги от последните 90 дни в базата данни на MangaVibe"
+
+msgid "Loading…"
+msgstr "Зареждане…"
+
+msgid "MangaVibe: a new book"
+msgstr "MangaVibe: нова книга"
+
+msgid "MangaVibe: a test message"
+msgstr "MangaVibe: пробно съобщение"
+
+msgid "MangaVibe: {n} new books"
+msgstr "MangaVibe: {n} нови книги"
+
+msgid "Messages about"
+msgstr "Съобщения за"
+
+msgid "New books"
+msgstr "Нови книги"
+
+msgid "New books will be told here."
+msgstr "Новите книги ще се съобщават тук."
+
+msgid "New books: a feed by day, and messages to ntfy, Discord or Apprise if you like"
+msgstr "Нови книги: списък по дни и, ако искате, съобщения до ntfy, Discord или Apprise"
+
+msgid "New books: {n} you haven't seen"
+msgstr "Нови книги: {n}, които не сте виждали"
+
+msgid "New for you"
+msgstr "Ново за вас"
+
+msgid "New series"
+msgstr "Нови поредици"
+
+msgid "New series: {title}"
+msgstr "Нова поредица: {title}"
+
+msgid "Not sent to: {targets}"
+msgstr "Не е изпратено до: {targets}"
+
+msgid "Nothing new in the series you follow (reading, planned, on hold or favorites)."
+msgstr "Нищо ново в поредиците, които следите (четени, за четене, на пауза или любими)."
+
+msgid "Nothing new yet."
+msgstr "Още нищо ново."
+
+msgid "ntfy topic address"
+msgstr "Адрес на тема в ntfy"
+
+msgid "Read"
+msgstr "Прочетена"
+
+msgid "Send a test message"
+msgstr "Изпращане на пробно съобщение"
+
+msgid "Sends a message to the ntfy, Discord or Apprise addresses you give, and nowhere else"
+msgstr "Изпраща съобщение до адресите за ntfy, Discord или Apprise, които дадете, и никъде другаде"
+
+msgid "Sent"
+msgstr "Изпратено"
+
+msgid "Series I follow"
+msgstr "Поредиците, които следя"
+
+msgid "Series someone reads"
+msgstr "Поредици, които някой чете"
+
+msgid "Show"
+msgstr "Покажи"
+
+msgid "The webhook address from a Discord channel's settings → Integrations"
+msgstr "Адресът на webhook от настройките на Discord канал → Integrations"
+
+msgid "Today"
+msgstr "Днес"
+
+msgid "What turned up in the library over the last 90 days, newest first. Not the books a new library brought when it was added."
+msgstr "Какво се появи в библиотеката през последните 90 дни, най-новото първо. Без книгите, които нова библиотека донесе при добавянето си."
+
+msgid "What turned up in your library: a feed by day for the series you follow (with a Home row), and a message per scan to ntfy, Discord or Apprise if you like."
+msgstr "Какво се появи в библиотеката ви: списък по дни за поредиците, които следите (и ред на началната страница), и по желание съобщение за всяко сканиране до ntfy, Discord или Apprise."
+
+msgid "Yesterday"
+msgstr "Вчера"
+
+msgid "You're behind"
+msgstr "Изоставате"
+
+msgid "{n} chapter out that you don't have"
+msgid_plural "{n} chapters out that you don't have"
+msgstr[0] "{n} излязла глава, която нямате"
+msgstr[1] "{n} излезли глави, които нямате"
+
+msgid "{out} out, you have up to {have}"
+msgstr "Излезли {out}, имате до {have}"
