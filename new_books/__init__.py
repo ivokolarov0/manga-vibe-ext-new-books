@@ -409,7 +409,7 @@ class NewBooks(Plugin):
     id = ID
     category = "library"
     name = "New books"
-    version = "1.0.0"  # a release tagged v<version> is offered as an update (see README)
+    version = "1.0.1"  # a release tagged v<version> is offered as an update (see README)
     repo = "ivokolarov0/manga-vibe-ext-new-books"
     description = (
         "What turned up in your library: a feed by day for the series you follow (with a Home row), "
@@ -475,6 +475,12 @@ class NewBooks(Plugin):
         """A removed account's "seen until" goes; nothing to do before the plugin first ran."""
         if has_table(ctx.db, seen.name):
             ctx.db.execute(delete(seen).where(seen.c.user_id == user_id))
+
+    def on_series_merged(self, ctx: Context, series: Series, into: Series, /) -> None:
+        """Its books are `into`'s now, so their news is too. Not as a new series: `into` may have been here before."""
+        if has_table(ctx.db, table.name):
+            values = {"series_id": into.id, "new_series": False}
+            ctx.db.execute(table.update().where(T.series_id == series.id).values(**values))
 
     def on_books_added(self, ctx: Context, event: dict, /) -> None:
         rows = record(ctx.db, event)
